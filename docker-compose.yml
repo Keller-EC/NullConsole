@@ -1,0 +1,18 @@
+services:
+  vuln:
+    build: ./lab
+    environment:
+      MODE: vuln
+      LISTEN: ":8443"
+    ports:
+      - "127.0.0.1:18200:8443"
+    restart: unless-stopped
+
+  patched:
+    build: ./lab
+    environment:
+      MODE: patched
+      LISTEN: ":8443"
+    ports:
+      - "127.0.0.1:18201:8443"
+    restart: unless-stopped
