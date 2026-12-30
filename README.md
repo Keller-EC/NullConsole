@@ -60,10 +60,11 @@ Vendor and authoritative sources:
 
 Public code survey:
 
-- GitHub code/repository search, grep.app, Sploitus and package feeds found
-  **no public PoC or working exploit** for CVE-2026-152654 as of 2026-12-29.
-  Only metadata/analysis repositories exist (for example
-  `0x45dd/CVE-2026-152654`, which contains a summary README and no exploit code).
+- **Before this repository**, GitHub code/repository search, grep.app, Sploitus
+  and package feeds found **no third-party public PoC or working exploit** for
+  CVE-2026-152654 as of 2026-12-29. Only metadata/analysis repositories existed
+  (for example `0x45dd/CVE-2026-152654`, which contains a summary README and no
+  exploit code). NullConsole itself is now the public PoC for this CVE.
 - No Metasploit module, Nuclei template or Exploit-DB entry was found.
 - SonicWall did not publish the vulnerable URI, request format or patch diff.
   CWE-288 describes the class: an alternate path reaches protected management
